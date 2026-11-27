@@ -1,14 +1,12 @@
-# Portfolio web
+# Mateo Guamán Cueva · Portfolio
 
-Sitio estático sin dependencias ni paso de build: `index.html`, `project.html` (plantilla) y `style.css`.
+Código fuente de mi portfolio profesional como ingeniero aeroespacial: proyectos de astrodinámica, aerodinámica computacional y monitorización de salud estructural (SHM).
 
-## Publicarlo en GitHub Pages
-1. Crea un repositorio público llamado `mguamancueva.github.io` y sube estos archivos a la raíz.
-2. En Settings → Pages, elige la rama `main` y la carpeta `/ (root)`.
-3. La web quedará en `https://mguamancueva.github.io`.
-4. Añade tu CV como `cv.pdf` en la raíz (el enlace de la portada ya apunta a él).
+**Web:** https://mguamancueva.github.io
 
-## Añadir un proyecto
-1. Copia `project.html` a `nombre-del-proyecto.html` en la raíz y rellena cada sección.
-2. En `index.html`, envuelve el título del proyecto con `<a href="nombre-del-proyecto.html">` y cambia el estado a "In progress" o "Complete".
-3. Pon las figuras en una carpeta `img/` y quita el atributo `hidden` de la etiqueta `<img>`.
+## Contacto
+- [LinkedIn](https://www.linkedin.com/in/mateoguamancueva)
+- [GitHub](https://github.com/mguamancueva)
+
+## Stack
+HTML y CSS estáticos, sin dependencias ni paso de compilación. Alojado en GitHub Pages.
