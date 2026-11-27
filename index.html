@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,400..600&display=swap"><link rel="stylesheet" href="style.css">
+<title>Mateo Guamán Cueva · Aerospace Engineer</title>
+<meta name="description" content="Portfolio of Mateo Guamán Cueva: structural health monitoring, computational aerodynamics and astrodynamics.">
+</head><body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header class="bar"><div class="wrap"><a class="brand" href="./">Mateo Guamán Cueva</a>
+<nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div>
+<h1>Aerospace engineer in structures, simulation and orbital mechanics</h1>
+<p>I work as a Structural Health Monitoring engineer at Capgemini Engineering, on projects with Airbus. My background is computational: a thesis on high-order mesh generation for CFD, and a growing focus on astrodynamics and space systems.</p>
+<p class="links"><a href="https://github.com/mguamancueva">GitHub</a><a href="https://www.linkedin.com/in/mateoguamancueva">LinkedIn</a><a href="cv.pdf">CV (PDF)</a></p>
+</div>
+<figure>
+<svg viewBox="0 0 480 400" role="img" aria-labelledby="ot"><title id="ot">Elliptical orbit around a focus, showing periapsis, apoapsis, semi-major axis a and true anomaly ν</title>
+<line class="thin dash" x1="40" y1="200" x2="440" y2="200"/>
+<ellipse class="orbit" cx="240" cy="200" rx="170" ry="136"/>
+<line class="thin" x1="240" y1="204" x2="240" y2="268"/><line class="thin" x1="410" y1="204" x2="410" y2="268"/>
+<line class="thin" x1="240" y1="262" x2="410" y2="262"/>
+<text x="325" y="282" text-anchor="middle" class="v">a</text>
+<line class="ray" x1="342" y1="200" x2="383.8" y2="127.5"/>
+<path class="ray" d="M370 200 A28 28 0 0 0 356 175.7" style="stroke-width:1.25"/>
+<text x="376" y="192" class="v">ν</text>
+<circle class="earth" cx="342" cy="200" r="12"/><text x="342" y="226" text-anchor="middle">Earth</text>
+<circle class="sat" cx="383.8" cy="127.5" r="5"/>
+<circle class="orbit" cx="410" cy="200" r="3" style="fill:var(--bg)"/><text x="418" y="188">periapsis</text>
+<circle class="orbit" cx="70" cy="200" r="3" style="fill:var(--bg)"/><text x="6" y="188">apoapsis</text>
+</svg>
+<figcaption>Orbit with e = 0.6. The elements a, e and ν are the starting point of every astrodynamics project below.</figcaption>
+</figure>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p style="max-width:62ch">Each project states the problem, the method, a validation against a reference, the results and their limits. Code and data are public.</p>
+<ul class="projects">
+<!-- When a project page exists, wrap its <h3> text in <a href="slug.html"> -->
+<li><div><h3>Orbit propagator from scratch</h3><p>Two-body motion plus J2, drag and solar radiation pressure, validated against SGP4 and GMAT.</p></div><div class="meta">Astrodynamics<br>Python</div><div class="status">Planned</div></li>
+<li><div><h3>Periodic orbits in the three-body problem</h3><p>Lagrange points, halo orbits by differential correction and invariant manifolds in the CR3BP.</p></div><div class="meta">Astrodynamics<br>Python</div><div class="status">Planned</div></li>
+<li><div><h3>Anomaly detection on public SHM data</h3><p>Feature extraction and detection on guided-wave data, comparing classical statistics with an autoencoder.</p></div><div class="meta">Structural health monitoring<br>Python</div><div class="status">Planned</div></li>
+<li><div><h3>High-order mesh generation workflow</h3><p>Automated meshing of canonical cases with a convergence study, based on my bachelor’s thesis.</p></div><div class="meta">Computational aerodynamics<br>Gmsh, Python</div><div class="status">Planned</div></li>
+</ul>
+</section>
+
+<section id="about" class="two">
+<div><h2>About</h2>
+<p>I graduated in Aerospace Engineering at the Universidad Politécnica de Madrid in 2026. My thesis dealt with high-order mesh generation and the automation of CFD preprocessing.</p>
+<p>Today I develop and analyse SHM systems for aerospace structures, and I am building toward a career in the space sector, where simulation and programming meet orbital mechanics.</p></div>
+<dl>
+<dt>Now</dt><dd>Structural Health Monitoring Engineer, Capgemini Engineering (since September 2026)</dd>
+<dt>Before</dt><dd>Computational Aerodynamics Research Intern, Universidad Politécnica de Madrid (2026)</dd>
+<dt>Education</dt><dd>BSc Aerospace Engineering, Universidad Politécnica de Madrid (2022–2026)</dd>
+<dt>Interests</dt><dd>Astrodynamics, orbital mechanics, space systems, CFD, scientific computing</dd>
+<dt>Languages</dt><dd>English C1 (Aptis ESOL)</dd>
+</dl>
+</section>
+
+<section id="contact" style="border:0">
+<h2>Contact</h2>
+<p>I am open to opportunities in the space sector. <a href="mailto:mateocueva8@gmail.com">mateocueva8@gmail.com</a></p>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Mateo Guamán Cueva</div></footer>
+</body></html>
