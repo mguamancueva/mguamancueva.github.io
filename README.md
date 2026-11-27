@@ -1,12 +1,14 @@
 # Mateo Guamán Cueva · Portfolio
 
-Código fuente de mi portfolio profesional como ingeniero aeroespacial: proyectos de astrodinámica, aerodinámica computacional y monitorización de salud estructural (SHM).
+Source code for my professional portfolio as an Aerospace Engineer, showcasing projects and technical interests in astrodynamics, computational aerodynamics, and Structural Health Monitoring (SHM).
 
-**Web:** https://mguamancueva.github.io
+**Website:** https://mguamancueva.github.io
 
-## Contacto
+## Contact
+
 - [LinkedIn](https://www.linkedin.com/in/mateoguamancueva)
 - [GitHub](https://github.com/mguamancueva)
 
-## Stack
-HTML y CSS estáticos, sin dependencias ni paso de compilación. Alojado en GitHub Pages.
+## Tech Stack
+
+Static HTML and CSS, with no external dependencies or build process. Hosted on GitHub Pages.
